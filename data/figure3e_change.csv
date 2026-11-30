@@ -1,0 +1,5 @@
+metric,value
+Adjacent background pairs,5
+Mean within-pair Pearson r,0.151
+"Mean within-pair slope, experimental change on model change",0.179
+Pooled skill relative to predicting no change,-0.235

@@ -1,0 +1,4 @@
+contrast,n,mean_nats,ci_lower,ci_upper
+Historical substitution,97,-0.073740,-0.405204,0.265469
+All controls,97,-0.722534,-1.038061,-0.427178
+Historical minus all controls,97,0.648795,0.391048,0.926477

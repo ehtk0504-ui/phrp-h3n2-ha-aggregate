@@ -1,0 +1,8 @@
+region,n_positions,mean_relative_grammaticality,mean_semantic_change
+signal_peptide,16,-6.389469,1.161044
+HA1,328,-8.190093,1.233922
+cleavage_site,1,-7.336190,1.774524
+HA2,221,-8.967277,1.220213
+fusion_peptide,13,-12.492126,1.559240
+transmembrane,21,-6.919885,0.872379
+cytoplasmic_tail,15,-6.162739,1.018269

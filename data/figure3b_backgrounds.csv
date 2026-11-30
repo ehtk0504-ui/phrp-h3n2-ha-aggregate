@@ -1,0 +1,7 @@
+strain,background,differences_from_hk68,n_haplotypes,base_rho,ci_lower,ci_upper,included_in_pairwise_epistasis
+A/Hong Kong/1/1968,HK68,0,576,0.498172,0.430960,0.558911,True
+A/Bangkok/1/1979,BKK79,40,576,0.344642,0.274214,0.416406,True
+A/Beijing/353/1989,BJ89,53,576,0.426452,0.357201,0.491353,False
+A/Moscow/10/1999,MOW99,61,576,0.465840,0.401779,0.526705,False
+A/Brisbane/10/2007,BNE07,73,576,0.176208,0.093133,0.257321,True
+A/North Dakota/26/2016,ND16,78,576,0.407331,0.334843,0.475605,True

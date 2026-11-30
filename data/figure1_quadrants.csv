@@ -1,0 +1,5 @@
+group,n_positions
+"Tolerant, low semantic change",183
+"Tolerant, high semantic change",100
+"Constrained, low semantic change",100
+"Constrained, high semantic change",183

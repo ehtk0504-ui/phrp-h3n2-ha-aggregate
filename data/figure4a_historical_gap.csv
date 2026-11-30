@@ -1,0 +1,5 @@
+model,controls,n,mean_nats,ci_lower,ci_upper
+Base 650M,All controls,97,0.648795,0.391048,0.926476
+Base 650M,Codon-accessible controls,97,0.561624534969951,0.31497733535737127,0.8318329597102747
+H3-specialized 650M,All controls,97,1.230044,0.583963,1.880616
+H3-specialized 650M,Codon-accessible controls,97,0.9163538085758811,0.18683345123366987,1.6118825843036657

@@ -1,0 +1,5 @@
+metric,n,value
+"Brisbane Spearman rho, all haplotypes",576,0.176
+"Brisbane Spearman rho, nonzero preferences",517,0.166
+"Leave-one-background-out Spearman rho, minimum",28,0.773
+"Leave-one-background-out Spearman rho, maximum",28,0.932

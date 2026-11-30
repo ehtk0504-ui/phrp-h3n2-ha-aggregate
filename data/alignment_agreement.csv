@@ -1,0 +1,5 @@
+metric,comparison,n,base_650m,h3_specialized_650m
+Spearman rho,All position-amino-acid pairs,10754,0.308,0.474
+Spearman rho,Observed position-amino-acid pairs,2816,0.443,0.652
+Match proportion,Variable positions,564,0.262,0.484
+Match proportion,Positions meeting ten-record cutoff,331,0.329,0.637

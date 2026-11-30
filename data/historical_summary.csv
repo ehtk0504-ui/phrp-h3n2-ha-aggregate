@@ -1,0 +1,12 @@
+metric,value
+Positions varying in six backgrounds,88
+Directional positions,57
+Stepwise or non-monotonic positions,21
+Reverting positions,10
+Transitions between successive samples,137
+Transitions analyzed,97
+Analyzed transitions to previously sampled residues,18
+Historical change greater than control,60
+Historical change below control,37
+"Median landscape Spearman rho, 15 historical pairs",0.97
+"Landscape movement Spearman rho, 36 pairs from nine backgrounds",0.842
