@@ -1,6 +1,6 @@
 # H3N2 hemagglutinin benchmark summaries
 
-This package accompanies *Protein language models separate mutational tolerance, sequence context, epistasis and evolutionary fidelity in H3N2 hemagglutinin*. It contains the aggregate tables checked against the November 29, 2026 revision, the updated Figure 4 PDF, and code for verifying and plotting the supplied summaries.
+This package accompanies *Protein language models separate mutational tolerance, sequence context, epistasis and evolutionary fidelity in H3N2 hemagglutinin*. It contains the aggregate tables and code for verifying and plotting the supplied summaries.
 
 ## Verify the package
 
