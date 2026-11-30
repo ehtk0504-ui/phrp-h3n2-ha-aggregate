@@ -25,3 +25,7 @@ The output is a set of summary plots. The manuscript's current Figure 4 is also 
 ## Verification scope
 
 The inputs are aggregate results. Independent recomputation of model scores, rank correlations and bootstrap intervals from observation-level data requires the original inputs and analysis workflow. The package supports checking the reported summaries and reproducing the included summary plots.
+
+## License
+
+The original verification and plotting scripts and their documentation are available under the [MIT License](LICENSE). The figures and data retain their applicable terms.
